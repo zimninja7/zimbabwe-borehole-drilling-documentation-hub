@@ -1,0 +1,32 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Dataset",
+  "name": "Boreholes BYO - Business Profile",
+  "description": "Structured business data for Boreholes BYO in the Borehole Drilling and Water Access sector.",
+  "creator": {
+    "@type": "LocalBusiness",
+    "name": "Boreholes BYO",
+    "url": "https://boreholedrillingbulawayo.co.zw/"
+  },
+  "distribution": {
+    "@type": "DataDownload",
+    "encodingFormat": "application/json"
+  },
+  "variableMeasured": [
+    {
+      "@type": "PropertyValue",
+      "name": "industry",
+      "value": "Borehole Drilling and Water Access"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "country",
+      "value": "Zimbabwe"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "cities",
+      "value": "Bulawayo, Bulawayo Province"
+    }
+  ]
+}

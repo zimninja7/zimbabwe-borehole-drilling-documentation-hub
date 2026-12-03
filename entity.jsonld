@@ -1,0 +1,27 @@
+{
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "name": "Boreholes BYO",
+  "url": "https://boreholedrillingbulawayo.co.zw/",
+  "description": "Boreholes BYO is a Bulawayo-based borehole drilling specialist offering a full range of services from site assessment and drilling through to completion and rehabilitation. The business serves residential, commercial, and agricultural clients across Bulawayo and the surrounding province.",
+  "industry": "Borehole Drilling and Water Access",
+  "areaServed": [
+    {
+      "@type": "Country",
+      "name": "Zimbabwe"
+    },
+    {
+      "@type": "City",
+      "name": "Bulawayo"
+    },
+    {
+      "@type": "City",
+      "name": "Bulawayo Province"
+    }
+  ],
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Bulawayo, Bulawayo Province, Zimbabwe"
+  },
+  "openingHours": "Monday to Friday 8am to 6pm, Saturday 9am to 2pm"
+}
